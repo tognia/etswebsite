@@ -1,78 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://etsnmoise.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etsnmoise.com/" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://etsnmoise.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etsnmoise.com/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://etsnmoise.com/projectsPage</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/projectsPage" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/projectsPage" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://etsnmoise.com/aboutPage</loc>
+    <loc>https://etsnmoise.com/en/projectsPage</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/projectsPage" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/projectsPage" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://etsnmoise.com/aboutPage</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/aboutPage" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/aboutPage" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://etsnmoise.com/en/aboutPage</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/aboutPage" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/aboutPage" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://etsnmoise.com/devisPage</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/devisPage" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/devisPage" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://etsnmoise.com/en/devisPage</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/devisPage" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/devisPage" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://etsnmoise.com/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/mentions-legales" />
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://etsnmoise.com/expertise/genie-civil</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://etsnmoise.com/en/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/mentions-legales" />
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
   </url>
+  <url>
+    <loc>https://etsnmoise.com/expertise/genie-civil</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/expertise/genie-civil" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/expertise/genie-civil" />
+    <changefreq>monthly</changefreq><priority>0.9</priority>
+  </url>
+  <url><loc>https://etsnmoise.com/en/expertise/genie-civil</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://etsnmoise.com/expertise/batiment</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/expertise/batiment" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/expertise/batiment" />
+    <changefreq>monthly</changefreq><priority>0.9</priority>
   </url>
+  <url><loc>https://etsnmoise.com/en/expertise/batiment</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://etsnmoise.com/expertise/etudes-conseil</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/expertise/etudes-conseil" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/expertise/etudes-conseil" />
+    <changefreq>monthly</changefreq><priority>0.9</priority>
   </url>
+  <url><loc>https://etsnmoise.com/en/expertise/etudes-conseil</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://etsnmoise.com/expertise/assistance-fonciere-suivi-chantier</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://etsnmoise.com/expertise/assistance-fonciere-suivi-chantier" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://etsnmoise.com/en/expertise/assistance-fonciere-suivi-chantier" />
+    <changefreq>monthly</changefreq><priority>0.9</priority>
   </url>
-  <url>
-    <loc>https://etsnmoise.com/project/1</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://etsnmoise.com/project/2</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://etsnmoise.com/project/3</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://etsnmoise.com/project/4</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://etsnmoise.com/project/5</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://etsnmoise.com/project/6</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <url><loc>https://etsnmoise.com/en/expertise/assistance-fonciere-suivi-chantier</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://etsnmoise.com/project/1</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://etsnmoise.com/en/project/1</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://etsnmoise.com/project/2</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://etsnmoise.com/en/project/2</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://etsnmoise.com/project/3</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://etsnmoise.com/en/project/3</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://etsnmoise.com/project/4</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://etsnmoise.com/en/project/4</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://etsnmoise.com/project/5</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://etsnmoise.com/en/project/5</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://etsnmoise.com/project/6</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://etsnmoise.com/en/project/6</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
